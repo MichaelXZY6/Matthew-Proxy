@@ -1,0 +1,403 @@
+/* ==========================================================================
+   Theme Definitions
+   Each theme sets CSS custom properties for all surface/bar/text colors.
+   Usage: import theme from './theming.module.css'
+          then apply theme['theme-default'], theme.searchBarColor, etc.
+   ========================================================================== */
+
+/* ---------- Theme: Midnight (Default) ---------- */
+.theme-default {
+  --surface-bg: #0e1a28;
+  --surface-bg-secondary: #111f30;
+  --bar-color: #070e15;
+  --tab-bar: #0b1320;
+  --tab-color: #c1d4f1;
+  --tab-outline: rgba(99, 102, 241, 0.25);
+  --omni-input: #0c1521;
+  --menu-color: #0d1726;
+  --text-primary: #c1d4f1;
+  --text-secondary: #7a8faa;
+  --text-muted: #4a5f7a;
+  --accent: #6366f1;
+  --accent-hover: #818cf8;
+  --card-bg: #111f30;
+  --card-border: rgba(99, 102, 241, 0.12);
+  --card-hover-border: rgba(99, 102, 241, 0.3);
+  --input-bg: #0c1521;
+  --input-border: rgba(99, 102, 241, 0.15);
+  --dropdown-bg: #0d1726;
+  --dropdown-border: rgba(99, 102, 241, 0.15);
+  --nav-bg: #070e15;
+  --nav-border: rgba(99, 102, 241, 0.1);
+  --settings-bg: #0e1a28;
+  --settings-sidebar: #0b1320;
+  --paginator-bg: #111f30;
+  --paginator-active: #6366f1;
+  --paginator-hover: rgba(99, 102, 241, 0.15);
+  --scrollbar-thumb: rgba(99, 102, 241, 0.2);
+  --glass-border-alpha: 0.15;
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-hover-bg: rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- Theme: Mocha ---------- */
+.theme-mocha {
+  --surface-bg: #1a1412;
+  --surface-bg-secondary: #211a16;
+  --bar-color: #0f0c0a;
+  --tab-bar: #151010;
+  --tab-color: #d4c4b0;
+  --tab-outline: rgba(180, 130, 80, 0.25);
+  --omni-input: #161110;
+  --menu-color: #1a1412;
+  --text-primary: #d4c4b0;
+  --text-secondary: #9a8575;
+  --text-muted: #6a5a4a;
+  --accent: #b48250;
+  --accent-hover: #c99a68;
+  --card-bg: #211a16;
+  --card-border: rgba(180, 130, 80, 0.12);
+  --card-hover-border: rgba(180, 130, 80, 0.3);
+  --input-bg: #161110;
+  --input-border: rgba(180, 130, 80, 0.15);
+  --dropdown-bg: #1a1412;
+  --dropdown-border: rgba(180, 130, 80, 0.15);
+  --nav-bg: #0f0c0a;
+  --nav-border: rgba(180, 130, 80, 0.1);
+  --settings-bg: #1a1412;
+  --settings-sidebar: #151010;
+  --paginator-bg: #211a16;
+  --paginator-active: #b48250;
+  --paginator-hover: rgba(180, 130, 80, 0.15);
+  --scrollbar-thumb: rgba(180, 130, 80, 0.2);
+  --glass-border-alpha: 0.15;
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-hover-bg: rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- Theme: Forest ---------- */
+.theme-forest {
+  --surface-bg: #0f1a14;
+  --surface-bg-secondary: #142119;
+  --bar-color: #080f0a;
+  --tab-bar: #0b140e;
+  --tab-color: #b0d4be;
+  --tab-outline: rgba(80, 180, 110, 0.25);
+  --omni-input: #0c150f;
+  --menu-color: #0f1a14;
+  --text-primary: #b0d4be;
+  --text-secondary: #758f7f;
+  --text-muted: #4a6a55;
+  --accent: #50b46e;
+  --accent-hover: #68c986;
+  --card-bg: #142119;
+  --card-border: rgba(80, 180, 110, 0.12);
+  --card-hover-border: rgba(80, 180, 110, 0.3);
+  --input-bg: #0c150f;
+  --input-border: rgba(80, 180, 110, 0.15);
+  --dropdown-bg: #0f1a14;
+  --dropdown-border: rgba(80, 180, 110, 0.15);
+  --nav-bg: #080f0a;
+  --nav-border: rgba(80, 180, 110, 0.1);
+  --settings-bg: #0f1a14;
+  --settings-sidebar: #0b140e;
+  --paginator-bg: #142119;
+  --paginator-active: #50b46e;
+  --paginator-hover: rgba(80, 180, 110, 0.15);
+  --scrollbar-thumb: rgba(80, 180, 110, 0.2);
+  --glass-border-alpha: 0.15;
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-hover-bg: rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- Theme: Dark ---------- */
+.theme-dark {
+  --surface-bg: #111111;
+  --surface-bg-secondary: #1a1a1a;
+  --bar-color: #0a0a0a;
+  --tab-bar: #0e0e0e;
+  --tab-color: #c8c8c8;
+  --tab-outline: rgba(160, 160, 160, 0.25);
+  --omni-input: #0f0f0f;
+  --menu-color: #131313;
+  --text-primary: #c8c8c8;
+  --text-secondary: #888888;
+  --text-muted: #555555;
+  --accent: #a0a0a0;
+  --accent-hover: #c0c0c0;
+  --card-bg: #1a1a1a;
+  --card-border: rgba(160, 160, 160, 0.1);
+  --card-hover-border: rgba(160, 160, 160, 0.25);
+  --input-bg: #0f0f0f;
+  --input-border: rgba(160, 160, 160, 0.12);
+  --dropdown-bg: #131313;
+  --dropdown-border: rgba(160, 160, 160, 0.12);
+  --nav-bg: #0a0a0a;
+  --nav-border: rgba(160, 160, 160, 0.08);
+  --settings-bg: #111111;
+  --settings-sidebar: #0e0e0e;
+  --paginator-bg: #1a1a1a;
+  --paginator-active: #a0a0a0;
+  --paginator-hover: rgba(160, 160, 160, 0.12);
+  --scrollbar-thumb: rgba(160, 160, 160, 0.15);
+  --glass-border-alpha: 0.15;
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-hover-bg: rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- Theme: Stellar ---------- */
+.theme-stellar {
+  --surface-bg: #12101f;
+  --surface-bg-secondary: #1a1728;
+  --bar-color: #0a0915;
+  --tab-bar: #0e0c1a;
+  --tab-color: #c4b8e8;
+  --tab-outline: rgba(139, 92, 246, 0.3);
+  --omni-input: #100e1c;
+  --menu-color: #13111f;
+  --text-primary: #c4b8e8;
+  --text-secondary: #8a7eb0;
+  --text-muted: #5a5080;
+  --accent: #8b5cf6;
+  --accent-hover: #a78bfa;
+  --card-bg: #1a1728;
+  --card-border: rgba(139, 92, 246, 0.15);
+  --card-hover-border: rgba(139, 92, 246, 0.35);
+  --input-bg: #100e1c;
+  --input-border: rgba(139, 92, 246, 0.18);
+  --dropdown-bg: #13111f;
+  --dropdown-border: rgba(139, 92, 246, 0.18);
+  --nav-bg: #0a0915;
+  --nav-border: rgba(139, 92, 246, 0.12);
+  --settings-bg: #12101f;
+  --settings-sidebar: #0e0c1a;
+  --paginator-bg: #1a1728;
+  --paginator-active: #8b5cf6;
+  --paginator-hover: rgba(139, 92, 246, 0.18);
+  --scrollbar-thumb: rgba(139, 92, 246, 0.22);
+  --glass-border-alpha: 0.15;
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-hover-bg: rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- Theme: Light ---------- */
+.theme-light {
+  --surface-bg: #f5f5f5;
+  --surface-bg-secondary: #eeeeee;
+  --bar-color: #e8e8e8;
+  --tab-bar: #f0f0f0;
+  --tab-color: #333333;
+  --tab-outline: rgba(99, 102, 241, 0.2);
+  --omni-input: #ffffff;
+  --menu-color: #f8f8f8;
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --text-muted: #999999;
+  --accent: #6366f1;
+  --accent-hover: #4f46e5;
+  --card-bg: #ffffff;
+  --card-border: rgba(0, 0, 0, 0.08);
+  --card-hover-border: rgba(99, 102, 241, 0.3);
+  --input-bg: #ffffff;
+  --input-border: rgba(0, 0, 0, 0.12);
+  --dropdown-bg: #ffffff;
+  --dropdown-border: rgba(0, 0, 0, 0.1);
+  --nav-bg: #e8e8e8;
+  --nav-border: rgba(0, 0, 0, 0.06);
+  --settings-bg: #f5f5f5;
+  --settings-sidebar: #eeeeee;
+  --paginator-bg: #ffffff;
+  --paginator-active: #6366f1;
+  --paginator-hover: rgba(99, 102, 241, 0.1);
+  --scrollbar-thumb: rgba(0, 0, 0, 0.15);
+  --glass-border-alpha: 0.3;
+  --glass-bg: rgba(0, 0, 0, 0.03);
+  --glass-hover-bg: rgba(0, 0, 0, 0.06);
+}
+
+/* ---------- Theme: Paper ---------- */
+.theme-paper {
+  --surface-bg: #f5f0e8;
+  --surface-bg-secondary: #efe8dc;
+  --bar-color: #e8e0d0;
+  --tab-bar: #f0e8da;
+  --tab-color: #3a3530;
+  --tab-outline: rgba(160, 130, 80, 0.2);
+  --omni-input: #faf5ed;
+  --menu-color: #f5f0e8;
+  --text-primary: #3a3530;
+  --text-secondary: #6a6055;
+  --text-muted: #9a9085;
+  --accent: #a08050;
+  --accent-hover: #8a6a3a;
+  --card-bg: #faf5ed;
+  --card-border: rgba(100, 80, 50, 0.1);
+  --card-hover-border: rgba(160, 130, 80, 0.3);
+  --input-bg: #faf5ed;
+  --input-border: rgba(100, 80, 50, 0.12);
+  --dropdown-bg: #faf5ed;
+  --dropdown-border: rgba(100, 80, 50, 0.1);
+  --nav-bg: #e8e0d0;
+  --nav-border: rgba(100, 80, 50, 0.08);
+  --settings-bg: #f5f0e8;
+  --settings-sidebar: #efe8dc;
+  --paginator-bg: #faf5ed;
+  --paginator-active: #a08050;
+  --paginator-hover: rgba(160, 130, 80, 0.12);
+  --scrollbar-thumb: rgba(100, 80, 50, 0.15);
+  --glass-border-alpha: 0.3;
+  --glass-bg: rgba(0, 0, 0, 0.03);
+  --glass-hover-bg: rgba(0, 0, 0, 0.06);
+}
+
+/* ==========================================================================
+   Compound Classes - These apply themed styles based on parent theme context
+   ========================================================================== */
+
+/* ---------- Search Bar ---------- */
+.searchBarColor {
+  background-color: var(--omni-input);
+  border: 1px solid var(--input-border);
+  color: var(--text-primary);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchBarColor:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.1);
+}
+
+/* ---------- Search Results Dropdown ---------- */
+.searchResultStyle {
+  background-color: var(--dropdown-bg);
+  border: 1px solid var(--dropdown-border);
+  color: var(--text-primary);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.searchResultStyle a,
+.searchResultStyle [role='option'] {
+  color: var(--text-primary);
+  transition: background-color 0.15s ease;
+}
+
+.searchResultStyle a:hover,
+.searchResultStyle [role='option']:hover,
+.searchResultStyle [role='option'][aria-selected='true'] {
+  background-color: var(--paginator-hover);
+}
+
+/* ---------- App / Game Item Card ---------- */
+.appItemColor {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  color: var(--text-primary);
+  border-radius: 10px;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.appItemColor:hover {
+  border-color: var(--card-hover-border);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- Navigation Bar ---------- */
+.navColor {
+  background-color: var(--nav-bg);
+  border-bottom: 1px solid var(--nav-border);
+  color: var(--text-primary);
+}
+
+.navColor a,
+.navColor button {
+  color: var(--text-secondary);
+  transition: color 0.15s ease;
+}
+
+.navColor a:hover,
+.navColor button:hover,
+.navColor a.active,
+.navColor button.active {
+  color: var(--text-primary);
+}
+
+/* ---------- Settings Page ---------- */
+.settingsStyle {
+  background-color: var(--settings-bg);
+  color: var(--text-primary);
+}
+
+.settingsStyle aside,
+.settingsStyle [role='navigation'] {
+  background-color: var(--settings-sidebar);
+  border-right: 1px solid var(--nav-border);
+}
+
+.settingsStyle input,
+.settingsStyle select,
+.settingsStyle textarea {
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  color: var(--text-primary);
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+.settingsStyle input:focus,
+.settingsStyle select:focus,
+.settingsStyle textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.1);
+}
+
+.settingsStyle label {
+  color: var(--text-secondary);
+}
+
+.settingsStyle h1,
+.settingsStyle h2,
+.settingsStyle h3 {
+  color: var(--text-primary);
+}
+
+/* ---------- Paginator Controls ---------- */
+.paginatorColor {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.paginatorColor button,
+.paginatorColor a {
+  background-color: var(--paginator-bg);
+  color: var(--text-secondary);
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-size: 14px;
+}
+
+.paginatorColor button:hover,
+.paginatorColor a:hover {
+  background-color: var(--paginator-hover);
+  color: var(--text-primary);
+}
+
+.paginatorColor button.active,
+.paginatorColor a.active,
+.paginatorColor button[aria-current='page'],
+.paginatorColor a[aria-current='page'] {
+  background-color: var(--paginator-active);
+  color: #ffffff;
+  border-color: var(--paginator-active);
+}
+
+.paginatorColor button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

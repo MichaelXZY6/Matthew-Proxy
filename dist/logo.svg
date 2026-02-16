@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" fill="none">
+  <defs>
+    <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6c5ce7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="12" width="56" height="56" rx="14" fill="url(#logo-grad)"/>
+  <text x="32" y="52" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="32" fill="white">M</text>
+  <text x="76" y="55" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="30" fill="#c1d4f1">Matthew Proxy</text>
+</svg>

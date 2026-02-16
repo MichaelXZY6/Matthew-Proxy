@@ -1,0 +1,51 @@
+.nav {
+  display: flex;
+  height: 2.5rem; /* h-10 */
+  align-items: center;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  gap: 1rem;
+  user-select: none;
+}
+
+.navItems {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navItems a,
+.navItems button {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary, #7a8faa);
+  text-decoration: none;
+  transition: color 0.15s ease;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.navItems a:hover,
+.navItems button:hover {
+  color: var(--text-primary, #c1d4f1);
+}
+
+.navItems a.active,
+.navItems button.active {
+  color: var(--text-primary, #c1d4f1);
+  position: relative;
+}
+
+.navItems a.active::after,
+.navItems button.active::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--accent, #6366f1);
+  border-radius: 1px;
+}

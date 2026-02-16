@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(python3:*)",
+      "Bash(npm view:*)",
+      "Bash(node -e:*)",
+      "Bash(timeout:*)",
+      "Bash(curl:*)",
+      "Bash(find:*)",
+      "Bash(unzip:*)",
+      "Bash(/opt/homebrew/bin/node:*)",
+      "Bash(SRC=\"/tmp/matthew-fix/未命名文件夹\")",
+      "Bash(DST=\"/Users/xiao/Desktop/Matthew Proxy/src\")",
+      "Bash(__NEW_LINE_3104b275a92bac97__ for f in Logo.jsx Discord.jsx Footer.jsx NavItem.jsx Bookmarks.jsx NewQuickLink.jsx EditQuickLink.jsx PanicDialog.jsx QuickLinks.jsx SearchContainer.jsx Settings.jsx Update.jsx)",
+      "Bash(do)",
+      "Bash(if diff -q \"$SRC/components/$f\" \"$DST/components/$f\")",
+      "Bash(then)",
+      "Bash(echo:*)",
+      "Bash(else)",
+      "Bash(fi)",
+      "Bash(done)",
+      "Bash(npx vite build)",
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
+      "Bash(PATH=\"/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin\")",
+      "Bash(export PATH=\"$HOME/.nvm/versions/node/v22.12.0/bin:$PATH\")",
+      "WebFetch(domain:github.com)",
+      "Bash(cd:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
